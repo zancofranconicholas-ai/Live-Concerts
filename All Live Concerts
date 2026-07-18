@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Live Archive</title>
+
+<style>
+body {
+font-family: Arial;
+max-width:900px;
+margin:auto;
+padding:40px;
+}
+
+h1 {
+font-size:45px;
+}
+
+.card {
+border:1px solid #ddd;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎵 My Live Archive</h1>
+
+<p>
+27 anni di concerti, festival e ricordi.
+</p>
+
+<div class="card">
+<h2>The National</h2>
+<p>
+Ferrara Sotto le Stelle<br>
+Italia<br>
+Boxer era
+</p>
+</div>
+
+
+<div class="card">
+<h2>Radiohead</h2>
+<p>
+NOS Alive - Lisbona 2016
+</p>
+</div>
+
+
+</body>
+</html>
